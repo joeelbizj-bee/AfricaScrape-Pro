@@ -1,0 +1,5 @@
+{
+  "name": "Africa Digital Business Scraper",
+  "description": "An AI-powered research tool to collect and export data on small digital businesses in Africa, featuring automated web search grounding and CSV export capabilities.",
+  "requestFramePermissions": []
+}
